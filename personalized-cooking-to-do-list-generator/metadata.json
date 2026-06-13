@@ -1,0 +1,6 @@
+{
+  "name": "Personalized Cooking To-Do List Generator",
+  "description": "Generates a personalized daily meal plan, shopping list, ingredient substitutions, budget feasibility, and step-by-step cooking to-do lists scaled to the user's daily schedule, dietary choices, and budget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
